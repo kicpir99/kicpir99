@@ -19,6 +19,7 @@ I am a Python / Backend Developer based in Wroclaw, Poland, with over 4 years of
 - **[Krawczyk & Partnerzy](https://github.com/kicpir99/interior-architecture-studio)** ([Live](https://interior-architecture-studio.vercel.app)) - Interior architecture studio web app in Next.js 16, React 19, TypeScript, and Tailwind CSS featuring a 3D isometric configurator, Before/After slider, and cost calculator.
 
 ### Contact
+- **Portfolio:** [kacperlamasz.pl](https://kacperlamasz.pl)
 - **LinkedIn:** [linkedin.com/in/kacper-lamasz](https://www.linkedin.com/in/kacper-lamasz)
 - **Email:** kacper.lamasz16@gmail.com
 
@@ -43,5 +44,6 @@ Jestem programistą Python / Backend z Wrocławia z ponad 4-letnim doświadczeni
 - **[Krawczyk & Partnerzy](https://github.com/kicpir99/interior-architecture-studio)** ([Demo](https://interior-architecture-studio.vercel.app)) - Strona studia architektury wnętrz w Next.js 16, React 19, TypeScript i Tailwind CSS z konfiguratorem izometrycznym 3D, suwakiem Przed i Po oraz kalkulatorem kosztów.
 
 ### Kontakt
+- **Portfolio:** [kacperlamasz.pl](https://kacperlamasz.pl)
 - **LinkedIn:** [linkedin.com/in/kacper-lamasz](https://www.linkedin.com/in/kacper-lamasz)
 - **E-mail:** kacper.lamasz16@gmail.com
